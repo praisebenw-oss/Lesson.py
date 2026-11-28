@@ -1,2 +1,1 @@
-# Lesson.py
-Practice codes
+# Python
